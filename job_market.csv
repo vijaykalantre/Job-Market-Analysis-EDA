@@ -1,0 +1,50 @@
+Job_Title,Company,Location,Salary,Experience,Skills,Job_Type
+Data Analyst,TCS,Pune,600000,1,SQL Python Excel,Full-Time
+Data Scientist,Infosys,Bangalore,1200000,2,Python ML SQL,Full-Time
+Python Developer,Google,Hyderabad,1500000,3,Python Django,Full-Time
+Data Analyst,Accenture,Mumbai,,1,Excel SQL,Contract
+ML Engineer,Amazon,Bangalore,1800000,4,Python ML DL,Full-Time
+Business Analyst,Wipro,Pune,700000,2,Excel SQL PowerBI,Full-Time
+Data Analyst,Capgemini,Bangalore,650000,1,SQL Python,Full-Time
+Data Scientist,IBM,Hyderabad,1300000,3,Python ML,Full-Time
+Python Developer,Infosys,Chennai,900000,2,Python Flask,Full-Time
+Data Analyst,TCS,Mumbai,620000,1,Excel SQL,Full-Time
+ML Engineer,Google,Bangalore,2000000,5,Python ML AI,Full-Time
+Business Analyst,Accenture,Pune,750000,3,SQL PowerBI,Full-Time
+Data Scientist,Amazon,Bangalore,1600000,4,Python ML DL,Full-Time
+Data Analyst,Wipro,Hyderabad,580000,1,Excel SQL,Contract
+Python Developer,Capgemini,Pune,850000,2,Python Django,Full-Time
+Data Scientist,IBM,Bangalore,1400000,3,Python SQL ML,Full-Time
+ML Engineer,Microsoft,Hyderabad,1900000,5,Python ML AI,Full-Time
+Data Analyst,Infosys,Pune,610000,1,SQL Excel,Full-Time
+Business Analyst,TCS,Mumbai,720000,2,Excel SQL,Full-Time
+Python Developer,Google,Bangalore,1550000,3,Python Flask,Full-Time
+Data Scientist,Accenture,Hyderabad,1250000,3,Python ML,Contract
+Data Analyst,Wipro,Bangalore,640000,2,SQL Python,Full-Time
+ML Engineer,Amazon,Pune,1750000,4,Python ML,Full-Time
+Business Analyst,IBM,Mumbai,780000,3,SQL PowerBI,Full-Time
+Python Developer,TCS,Chennai,820000,2,Python Django,Full-Time
+Data Scientist,Google,Bangalore,1650000,4,Python ML DL,Full-Time
+Data Analyst,Capgemini,Pune,,1,Excel SQL,Contract
+ML Engineer,Infosys,Hyderabad,1500000,4,Python ML,Full-Time
+Business Analyst,Wipro,Bangalore,730000,2,SQL Excel,Full-Time
+Python Developer,Amazon,Bangalore,1400000,3,Python Flask,Full-Time
+Data Scientist,IBM,Pune,1350000,3,Python ML,Full-Time
+Data Analyst,Infosys,Mumbai,600000,1,Excel SQL,Full-Time
+ML Engineer,Google,Bangalore,2100000,6,Python AI ML,Full-Time
+Business Analyst,Accenture,Hyderabad,760000,3,SQL PowerBI,Contract
+Python Developer,Capgemini,Pune,880000,2,Python Django,Full-Time
+Data Scientist,TCS,Bangalore,1100000,2,Python ML,Full-Time
+Data Analyst,Wipro,Pune,590000,1,Excel SQL,Full-Time
+ML Engineer,Amazon,Bangalore,1850000,5,Python ML DL,Full-Time
+Business Analyst,IBM,Pune,800000,4,SQL Excel,Full-Time
+Python Developer,Infosys,Bangalore,920000,2,Python Flask,Full-Time
+Data Scientist,Google,Hyderabad,1500000,4,Python ML,Full-Time
+Data Analyst,Capgemini,Mumbai,630000,2,SQL Excel,Contract
+ML Engineer,Microsoft,Bangalore,1950000,5,Python AI ML,Full-Time
+Business Analyst,TCS,Pune,740000,3,Excel SQL,Full-Time
+Python Developer,Amazon,Hyderabad,1350000,3,Python Django,Full-Time
+Data Scientist,Infosys,Bangalore,1250000,3,Python ML,Full-Time
+Data Analyst,Wipro,Chennai,570000,1,Excel SQL,Full-Time
+ML Engineer,Google,Pune,1700000,4,Python ML,Full-Time
+Business Analyst,Capgemini,Bangalore,760000,3,SQL PowerBI,Full-Time
